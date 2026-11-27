@@ -2892,7 +2892,7 @@ const CHARACTERS=[
     ],
     "bounty": 5046000000,
     "height": 6.66,
-    "arc": "Marineford",
+    "arc": "Jaya",
     "aliases": [
       "Whitebeard",
       "Barba Branca"
