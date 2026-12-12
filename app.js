@@ -76,7 +76,7 @@ function saveStats(s){localStorage.setItem(STATS_KEY,JSON.stringify(s))}
 function yesterdayKey(){const d=new Date();d.setDate(d.getDate()-1);return dayKey(d)}
 function effectiveStreak(s){return s.lastWin&&(s.lastWin===dayKey()||s.lastWin===yesterdayKey())?s.streak:0}
 function flagTier(streak){
-  if(streak>=101)return"jolly";
+  streak=streak>0?((streak-1)%100)+1:0;
   if(streak>=91)return"black";
   if(streak>=81)return"purple";
   if(streak>=71)return"blue-dark";
@@ -92,8 +92,10 @@ function updateStats(){
   const s=loadStats(),streak=effectiveStreak(s);
   const flag=document.querySelector("#streakFlag")||document.querySelector(".daysFlag"),num=document.querySelector("#streakCount")||document.querySelector("#playedDays");
   if(flag){
-    const tier=flagTier(streak),img=flag.querySelector(".flagArt")||flag.querySelector("img"),assetTier=tier==="jolly"?"black":tier;
+    const tier=flagTier(streak),img=flag.querySelector(".flagArt")||flag.querySelector("img"),assetTier=tier;
     flag.dataset.tier=tier;
+    flag.dataset.emblem=streak>=101?"grand-line":"";
+    const emblem=flag.querySelector(".flagEmblem");if(emblem)emblem.hidden=streak<101;
     const src=`images/flags/days-flag-${assetTier}.webp`;
     if(img){img.classList.add("flagArt");img.src=src;}
   }
