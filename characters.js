@@ -2199,7 +2199,7 @@ const CHARACTERS=[
     ],
     "bounty": 480000000,
     "height": 6.8,
-    "arc": "Dressrosa"
+    "arc": "Zou"
   },
   {
     "name": "Makino",
