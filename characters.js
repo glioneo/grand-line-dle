@@ -2932,7 +2932,7 @@ const CHARACTERS=[
     ],
     "bounty": 0,
     "height": 5.03,
-    "arc": "Marineford",
+    "arc": "Jaya",
     "aliases": [
       "Diamond Jozu",
       "Jozu Diamante"
