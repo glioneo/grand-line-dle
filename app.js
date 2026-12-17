@@ -24,7 +24,7 @@ function bounty(n){
   if(n===0)return"—";
   if(n>=1e9){let v=Math.floor(n/1e8)/10;return`${Number.isInteger(v)?v.toFixed(0):v.toFixed(1)}B`}
   if(n>=1e6)return`${Math.floor(n/1e6)}M`;
-  if(n>=1e3)return`${Math.floor(n/1e3)}K`;
+  if(n>=1e3)return`${n/1e3}K`;
   return String(n)
 }
 function height(n){return n===0?"—":n>=10?`${n.toFixed(1).replace(".",",")}m`:`${n.toFixed(2).replace(".",",")}m`}
@@ -43,6 +43,7 @@ function arcCell(v){
   return`<div class="cell ${same?"ok":"bad"}">${v}${same||!known?"":`<span class="arrow">${vi<ti?"↑":"↓"}</span>`}</div>`
 }
 function hakiClass(v,t){
+  if(v.haki==="Desconhecido"||t.haki==="Desconhecido")return v.haki===t.haki?"ok":"bad";
   const a=v.haki_types||[],b=t.haki_types||[];
   if(a.length===b.length&&a.every(x=>b.includes(x)))return"ok";
   if(a.some(x=>b.includes(x)))return"partial";

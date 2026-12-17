@@ -530,7 +530,7 @@ const CHARACTERS=[
     "name": "Spandam",
     "image": "spandam.jpg",
     "gender": "Masculino",
-    "affiliation": "Governo Mundial",
+    "affiliation": "CP0",
     "origin": "Grand Line",
     "fruit": "Sem fruta",
     "haki": "Nenhum",
@@ -620,7 +620,7 @@ const CHARACTERS=[
       "Armamento"
     ],
     "bounty": 0,
-    "height": 3.18,
+    "height": 3.38,
     "arc": "Enies Lobby"
   },
   {
@@ -720,7 +720,7 @@ const CHARACTERS=[
     "name": "Vergo",
     "image": "vergo_v47.jpg",
     "gender": "Masculino",
-    "affiliation": "Marinha",
+    "affiliation": "Piratas Donquixote",
     "origin": "North Blue",
     "fruit": "Sem fruta",
     "haki": "2 tipos",
@@ -759,7 +759,7 @@ const CHARACTERS=[
     "haki_types": [],
     "bounty": 0,
     "height": 1.1,
-    "arc": "Dressrosa"
+    "arc": "Punk Hazard"
   },
   {
     "name": "Giolla",
@@ -772,7 +772,7 @@ const CHARACTERS=[
     "haki_types": [],
     "bounty": 0,
     "height": 2.21,
-    "arc": "Dressrosa"
+    "arc": "Punk Hazard"
   },
   {
     "name": "Viola",
@@ -796,14 +796,11 @@ const CHARACTERS=[
     "affiliation": "Piratas Donquixote",
     "origin": "North Blue",
     "fruit": "Sem fruta",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 61000000,
     "height": 1.57,
-    "arc": "Dressrosa"
+    "arc": "Punk Hazard"
   },
   {
     "name": "Senor Pink",
@@ -812,11 +809,8 @@ const CHARACTERS=[
     "affiliation": "Piratas Donquixote",
     "origin": "North Blue",
     "fruit": "Paramecia",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 58000000,
     "height": 2.44,
     "arc": "Dressrosa"
@@ -828,14 +822,11 @@ const CHARACTERS=[
     "affiliation": "Piratas Donquixote",
     "origin": "North Blue",
     "fruit": "Paramecia",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 11000000,
     "height": 4.4,
-    "arc": "Dressrosa"
+    "arc": "Punk Hazard"
   },
   {
     "name": "Dellinger",
@@ -844,11 +835,8 @@ const CHARACTERS=[
     "affiliation": "Piratas Donquixote",
     "origin": "North Blue",
     "fruit": "Sem fruta",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 15000000,
     "height": 1.45,
     "arc": "Dressrosa"
@@ -860,14 +848,11 @@ const CHARACTERS=[
     "affiliation": "Piratas Donquixote",
     "origin": "North Blue",
     "fruit": "Paramecia",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 31000000,
     "height": 2.6,
-    "arc": "Dressrosa"
+    "arc": "Punk Hazard"
   },
   {
     "name": "Buffalo",
@@ -889,11 +874,8 @@ const CHARACTERS=[
     "affiliation": "Família Happo",
     "origin": "North Blue",
     "fruit": "Paramecia",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 0,
     "height": 1.81,
     "arc": "Punk Hazard"
@@ -940,7 +922,7 @@ const CHARACTERS=[
     "haki": "Nenhum",
     "haki_types": [],
     "bounty": 0,
-    "height": 2.25,
+    "height": 0,
     "arc": "Dressrosa"
   },
   {
@@ -948,11 +930,11 @@ const CHARACTERS=[
     "image": "bepo.jpg",
     "gender": "Masculino",
     "affiliation": "Piratas Heart",
-    "origin": "North Blue",
+    "origin": "Grand Line",
     "fruit": "Sem fruta",
     "haki": "Nenhum",
     "haki_types": [],
-    "bounty": 500,
+    "bounty": 1500,
     "height": 2.4,
     "arc": "Sabaody"
   },
@@ -966,7 +948,7 @@ const CHARACTERS=[
     "haki": "Nenhum",
     "haki_types": [],
     "bounty": 0,
-    "height": 2.0,
+    "height": 0,
     "arc": "Sabaody"
   },
   {
@@ -979,7 +961,7 @@ const CHARACTERS=[
     "haki": "Nenhum",
     "haki_types": [],
     "bounty": 0,
-    "height": 2.01,
+    "height": 0,
     "arc": "Sabaody"
   },
   {
@@ -992,7 +974,7 @@ const CHARACTERS=[
     "haki": "Nenhum",
     "haki_types": [],
     "bounty": 0,
-    "height": 3.2,
+    "height": 0,
     "arc": "Sabaody"
   },
   {
@@ -1018,9 +1000,8 @@ const CHARACTERS=[
     "affiliation": "Piratas do Barba Negra",
     "origin": "Grand Line",
     "fruit": "Paramecia",
-    "haki": "2 tipos",
+    "haki": "1 tipo",
     "haki_types": [
-      "Observação",
       "Armamento"
     ],
     "bounty": 0,
@@ -1056,7 +1037,7 @@ const CHARACTERS=[
     ],
     "bounty": 0,
     "height": 5.05,
-    "arc": "Impel Down"
+    "arc": "Marineford"
   },
   {
     "name": "Laffitte",
@@ -1064,7 +1045,7 @@ const CHARACTERS=[
     "gender": "Masculino",
     "affiliation": "Piratas do Barba Negra",
     "origin": "West Blue",
-    "fruit": "Zoan",
+    "fruit": "Desconhecido",
     "haki": "1 tipo",
     "haki_types": [
       "Observação"
@@ -1087,7 +1068,7 @@ const CHARACTERS=[
     ],
     "bounty": 0,
     "height": 3.61,
-    "arc": "Impel Down"
+    "arc": "Marineford"
   },
   {
     "name": "Sanjuan Wolf",
@@ -1102,8 +1083,8 @@ const CHARACTERS=[
       "Armamento"
     ],
     "bounty": 0,
-    "height": 180.0,
-    "arc": "Impel Down"
+    "height": 180,
+    "arc": "Marineford"
   },
   {
     "name": "Vasco Shot",
@@ -1119,7 +1100,7 @@ const CHARACTERS=[
     ],
     "bounty": 0,
     "height": 5.73,
-    "arc": "Impel Down"
+    "arc": "Marineford"
   },
   {
     "name": "Doc Q",
@@ -1196,11 +1177,8 @@ const CHARACTERS=[
     "affiliation": "Grande Frota do Chapéu de Palha",
     "origin": "Grand Line",
     "fruit": "Sem fruta",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 0,
     "height": 2.25,
     "arc": "Dressrosa"
@@ -1258,7 +1236,7 @@ const CHARACTERS=[
     ],
     "bounty": 1965000000,
     "height": 2.53,
-    "arc": "Whisky Peak",
+    "arc": "Alabasta",
     "aliases": [
       "Mr. 0"
     ]
@@ -1274,7 +1252,7 @@ const CHARACTERS=[
     "haki_types": [],
     "bounty": 75000000,
     "height": 2.12,
-    "arc": "Whisky Peak",
+    "arc": "Alabasta",
     "aliases": [
       "Mr. 1"
     ]
@@ -1359,7 +1337,7 @@ const CHARACTERS=[
       "Observação",
       "Armamento"
     ],
-    "bounty": 0,
+    "bounty": 3000000000,
     "height": 2.7,
     "arc": "Dressrosa",
     "aliases": [
@@ -1378,7 +1356,7 @@ const CHARACTERS=[
       "Observação",
       "Armamento"
     ],
-    "bounty": 0,
+    "bounty": 3000000000,
     "height": 3.08,
     "arc": "Reverie",
     "aliases": [
@@ -1399,9 +1377,9 @@ const CHARACTERS=[
       "Armamento",
       "Rei"
     ],
-    "bounty": 0,
+    "bounty": 3000000000,
     "height": 2.87,
-    "arc": "Water 7",
+    "arc": "Pós-Enies Lobby",
     "aliases": [
       "Herói da Marinha",
       "Hero of the Marines",
@@ -1453,7 +1431,7 @@ const CHARACTERS=[
       "Armamento"
     ],
     "bounty": 0,
-    "height": 2.0,
+    "height": 0,
     "arc": "Marineford"
   },
   {
@@ -1469,7 +1447,7 @@ const CHARACTERS=[
       "Armamento"
     ],
     "bounty": 0,
-    "height": 2.0,
+    "height": 0,
     "arc": "Water 7"
   },
   {
@@ -1498,7 +1476,7 @@ const CHARACTERS=[
     "haki": "Nenhum",
     "haki_types": [],
     "bounty": 0,
-    "height": 2.0,
+    "height": 0,
     "arc": "Enies Lobby"
   },
   {
@@ -1537,12 +1515,11 @@ const CHARACTERS=[
     "affiliation": "Marinha",
     "origin": "East Blue",
     "fruit": "Sem fruta",
-    "haki": "2 tipos",
+    "haki": "1 tipo",
     "haki_types": [
-      "Observação",
       "Armamento"
     ],
-    "bounty": 0,
+    "bounty": 100000000,
     "height": 1.79,
     "arc": "Romance Dawn"
   },
@@ -1606,8 +1583,10 @@ const CHARACTERS=[
     "affiliation": "Sem afiliação",
     "origin": "South Blue",
     "fruit": "Sem fruta",
-    "haki": "Nenhum",
-    "haki_types": [],
+    "haki": "1 tipo",
+    "haki_types": [
+      "Armamento"
+    ],
     "bounty": 0,
     "height": 19.5,
     "arc": "Enies Lobby"
@@ -1663,7 +1642,7 @@ const CHARACTERS=[
       "Observação",
       "Armamento"
     ],
-    "bounty": 0,
+    "bounty": 500000000,
     "height": 2.79,
     "arc": "Sabaody"
   },
@@ -1834,7 +1813,7 @@ const CHARACTERS=[
     ],
     "bounty": 1000000000,
     "height": 8.3,
-    "arc": "Zou"
+    "arc": "Dressrosa"
   },
   {
     "name": "Sasaki",
@@ -1863,7 +1842,7 @@ const CHARACTERS=[
     "haki_types": [],
     "bounty": 230000000,
     "height": 5.2,
-    "arc": "Fish-Man Island"
+    "arc": "Amazon Lily"
   },
   {
     "name": "Neptune",
@@ -1885,8 +1864,10 @@ const CHARACTERS=[
     "affiliation": "Reino Ryugu",
     "origin": "Grand Line",
     "fruit": "Sem fruta",
-    "haki": "Nenhum",
-    "haki_types": [],
+    "haki": "1 tipo",
+    "haki_types": [
+      "Observação"
+    ],
     "bounty": 0,
     "height": 11.87,
     "arc": "Fish-Man Island"
@@ -1986,7 +1967,7 @@ const CHARACTERS=[
     "haki_types": [],
     "bounty": 32000000,
     "height": 2.38,
-    "arc": "Alabasta",
+    "arc": "Little Garden",
     "aliases": [
       "Mr. 2",
       "Mr. 2 Bon Kurei",
@@ -2050,7 +2031,7 @@ const CHARACTERS=[
     "haki_types": [],
     "bounty": 10000000,
     "height": 1.97,
-    "arc": "Little Garden",
+    "arc": "Whisky Peak",
     "aliases": [
       "Mr. 5"
     ]
@@ -2144,12 +2125,12 @@ const CHARACTERS=[
     "image": "oars.jpg",
     "gender": "Masculino",
     "affiliation": "Thriller Bark Pirates",
-    "origin": "Grand Line",
+    "origin": "North Blue",
     "fruit": "Sem fruta",
     "haki": "Nenhum",
     "haki_types": [],
     "bounty": 0,
-    "height": 67.0,
+    "height": 67,
     "arc": "Thriller Bark"
   },
   {
@@ -2179,7 +2160,7 @@ const CHARACTERS=[
     ],
     "bounty": 296000000,
     "height": 6.89,
-    "arc": "Thriller Bark",
+    "arc": "Jaya",
     "aliases": [
       "Tyrant",
       "Tirano"
@@ -2320,11 +2301,8 @@ const CHARACTERS=[
     "affiliation": "Exército Revolucionário",
     "origin": "Grand Line",
     "fruit": "Paramecia",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 0,
     "height": 4.49,
     "arc": "Impel Down",
@@ -2341,11 +2319,8 @@ const CHARACTERS=[
     "affiliation": "Exército Revolucionário",
     "origin": "Grand Line",
     "fruit": "Sem fruta",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 0,
     "height": 1.6,
     "arc": "Fish-Man Island"
@@ -2413,7 +2388,7 @@ const CHARACTERS=[
     "haki_types": [],
     "bounty": 0,
     "height": 1.69,
-    "arc": "Whisky Peak",
+    "arc": "Reverse Mountain",
     "aliases": [
       "Miss Wednesday"
     ]
@@ -2429,7 +2404,7 @@ const CHARACTERS=[
     "haki_types": [],
     "bounty": 0,
     "height": 1.82,
-    "arc": "Alabasta"
+    "arc": "Drum Island"
   },
   {
     "name": "Chaka",
@@ -2477,8 +2452,10 @@ const CHARACTERS=[
     "affiliation": "Shandia",
     "origin": "Grand Line",
     "fruit": "Sem fruta",
-    "haki": "Nenhum",
-    "haki_types": [],
+    "haki": "1 tipo",
+    "haki_types": [
+      "Observação"
+    ],
     "bounty": 0,
     "height": 2.22,
     "arc": "Skypiea"
@@ -2681,7 +2658,7 @@ const CHARACTERS=[
     ],
     "bounty": 0,
     "height": 1.88,
-    "arc": "Sabaody",
+    "arc": "Orange Town",
     "aliases": [
       "Dark King",
       "Rei das Trevas"
@@ -2729,7 +2706,7 @@ const CHARACTERS=[
       "Observação"
     ],
     "bounty": 0,
-    "height": 2.95,
+    "height": 3.22,
     "arc": "Punk Hazard"
   },
   {
@@ -2739,11 +2716,8 @@ const CHARACTERS=[
     "affiliation": "Piratas Fire Tank",
     "origin": "West Blue",
     "fruit": "Paramecia",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 350000000,
     "height": 1.66,
     "arc": "Sabaody",
@@ -2756,11 +2730,10 @@ const CHARACTERS=[
     "image": "bonney.jpg",
     "gender": "Feminino",
     "affiliation": "Piratas Bonney",
-    "origin": "South Blue",
+    "origin": "Red Line",
     "fruit": "Paramecia",
-    "haki": "2 tipos",
+    "haki": "1 tipo",
     "haki_types": [
-      "Observação",
       "Armamento"
     ],
     "bounty": 320000000,
@@ -2838,11 +2811,8 @@ const CHARACTERS=[
     "affiliation": "Piratas do Monge Caído",
     "origin": "Sky Island",
     "fruit": "Paramecia",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 108000000,
     "height": 3.88,
     "arc": "Sabaody",
@@ -2856,7 +2826,7 @@ const CHARACTERS=[
     "image": "hannyabal.jpg",
     "gender": "Masculino",
     "affiliation": "Impel Down",
-    "origin": "Grand Line",
+    "origin": "South Blue",
     "fruit": "Sem fruta",
     "haki": "Nenhum",
     "haki_types": [],
@@ -2998,7 +2968,7 @@ const CHARACTERS=[
     "haki_types": [],
     "bounty": 210000000,
     "height": 2.28,
-    "arc": "Fish-Man Island"
+    "arc": "Retorno a Sabaody"
   },
   {
     "name": "Kyros",
@@ -3007,11 +2977,8 @@ const CHARACTERS=[
     "affiliation": "Reino de Dressrosa",
     "origin": "Grand Line",
     "fruit": "Sem fruta",
-    "haki": "2 tipos",
-    "haki_types": [
-      "Observação",
-      "Armamento"
-    ],
+    "haki": "Desconhecido",
+    "haki_types": [],
     "bounty": 0,
     "height": 2.98,
     "arc": "Dressrosa"
@@ -3167,7 +3134,7 @@ const CHARACTERS=[
     ],
     "bounty": 602000000,
     "height": 1.87,
-    "arc": "Dressrosa"
+    "arc": "Pós-Guerra"
   },
   {
     "name": "Carrot",
@@ -3669,7 +3636,7 @@ const CHARACTERS=[
     "haki_types": [],
     "bounty": 0,
     "height": 1.66,
-    "arc": "Whole Cake Island"
+    "arc": "Fish-Man Island"
   },
   {
     "name": "Vinsmoke Judge",
@@ -3742,7 +3709,7 @@ const CHARACTERS=[
     "gender": "Masculino",
     "affiliation": "Piratas da Big Mom",
     "origin": "Grand Line",
-    "fruit": "Paramecia",
+    "fruit": "Zoan",
     "haki": "2 tipos",
     "haki_types": [
       "Observação",
@@ -3758,7 +3725,7 @@ const CHARACTERS=[
     "gender": "Feminino",
     "affiliation": "Sem afiliação",
     "origin": "Grand Line",
-    "fruit": "Sem fruta",
+    "fruit": "Zoan",
     "haki": "2 tipos",
     "haki_types": [
       "Observação",
@@ -3947,4 +3914,4 @@ const CHARACTERS=[
     "arc": "Syrup Village"
   }
 ];
-const ARC_ORDER=["Romance Dawn", "Orange Town", "Syrup Village", "Baratie", "Arlong Park", "Loguetown", "Reverse Mountain", "Whisky Peak", "Little Garden", "Drum Island", "Alabasta", "Jaya", "Skypiea", "Long Ring Long Land", "Water 7", "Enies Lobby", "Thriller Bark", "Sabaody", "Amazon Lily", "Impel Down", "Marineford", "Fish-Man Island", "Punk Hazard", "Dressrosa", "Zou", "Whole Cake Island", "Reverie", "Wano", "Egghead"];
+const ARC_ORDER=["Romance Dawn", "Orange Town", "Syrup Village", "Baratie", "Arlong Park", "Loguetown", "Reverse Mountain", "Whisky Peak", "Little Garden", "Drum Island", "Alabasta", "Jaya", "Skypiea", "Long Ring Long Land", "Water 7", "Enies Lobby", "Pós-Enies Lobby", "Thriller Bark", "Sabaody", "Amazon Lily", "Impel Down", "Marineford", "Pós-Guerra", "Retorno a Sabaody", "Fish-Man Island", "Punk Hazard", "Dressrosa", "Zou", "Whole Cake Island", "Reverie", "Wano", "Egghead"];
